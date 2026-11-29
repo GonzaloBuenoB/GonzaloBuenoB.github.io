@@ -4,11 +4,11 @@ Public academic website: https://gonzalobuenob.github.io/.
 
 ## Maintenance
 
-- Edit `index.html` for biography, research, tools, presentations, education and teaching. Check publication status, authorship, titles, dates and links before publishing.
+- Edit `index.html` for biography, research interests, experience, education, teaching and honors; `research.html` for papers and presentations; `tools.html` for tools and data. Shared styles are in `styles.css`; keep navigation labels and links, the footer and the analytics script consistent across pages, with `aria-current="page"` on the active link. Check publication status, authorship, titles, dates and links before publishing.
 - Replace `cv.pdf` when updating the public CV; keep its stable filename and verify the link in the page.
-- Store only approved public paper PDFs in `papers/`; update the corresponding links in `index.html`. Private or unapproved manuscripts must not be committed to this public repository, even temporarily.
+- Store only approved public paper PDFs in `papers/`; update the corresponding links in the pages. Private or unapproved manuscripts must not be committed to this public repository, even temporarily.
 - Update `photo.jpeg` only when replacing the public profile photo.
-- Maintain the canonical URL, metadata and structured data in `index.html`; keep `robots.txt` and `sitemap.xml` aligned with the public URL and update the sitemap last-modified date when the published page changes materially.
+- Maintain each page's canonical URL, title and meta description (structured data is in `index.html`); keep `robots.txt` and `sitemap.xml` aligned with the public URLs and update the sitemap last-modified date when the published page changes materially.
 
 ## Before and after publishing
 

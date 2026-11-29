@@ -36,81 +36,20 @@
   }
 }
 </script>
-<style>
-  :root {
-    --ink: #1d1d1f; --muted: #5f6368; --rule: #e3e3e3;
-    --accent: #1f4e79; --bg: #ffffff; --tag: #eef3f8;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; background: var(--bg); color: var(--ink);
-    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-    font-size: 17px; line-height: 1.6;
-  }
-  .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
-  main { max-width: 780px; margin: 0 auto; padding: 56px 24px 80px; }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-
-  header { display: flex; gap: 28px; align-items: center; justify-content: space-between; margin-bottom: 28px; }
-  header img { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; object-position: center 15%; flex-shrink: 0; }
-  h1 { font-size: 2.1rem; font-weight: 600; margin: 0 0 2px; letter-spacing: -0.01em; }
-  .role { color: var(--muted); margin: 0 0 12px; line-height: 1.4; }
-  .links { font-size: 0.88rem; }
-  .links a { margin-right: 16px; white-space: nowrap; }
-
-  .intro p { margin: 0 0 14px; }
-
-  h2 {
-    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
-    font-size: 1.15rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--accent); border-bottom: 1px solid var(--rule);
-    padding-bottom: 6px; margin: 48px 0 6px;
-  }
-  h3 { font-size: 1.20rem; font-weight: 600; font-style: italic; margin: 24px 0 8px; color: var(--ink); }
-
-  .paper { padding: 16px 0; border-bottom: 1px solid var(--rule); }
-  .paper:last-child { border-bottom: none; }
-  .ptitle { font-weight: 600; font-size: 1.04rem; }
-  .status { margin: 2px 0 6px; color: var(--muted); font-size: 0.95rem; }
-  .tag {
-    display: inline-block; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
-    font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
-    background: var(--tag); color: var(--accent); padding: 1px 7px; border-radius: 3px;
-    margin-right: 6px; vertical-align: 1px;
-  }
-  .blurb { margin: 6px 0 4px; }
-  details { margin-top: 6px; }
-  summary {
-    cursor: pointer; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
-    font-size: 0.85rem; color: var(--accent); list-style: none; display: inline-block;
-  }
-  summary::-webkit-details-marker { display: none; }
-  summary::before { content: "+ "; }
-  details[open] summary::before { content: "− "; }
-  details p { margin: 8px 0 0; padding-left: 14px; border-left: 2px solid var(--rule); font-size: 0.95rem; color: var(--ink); }
-  .plinks { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 0.85rem; margin-left: 14px; }
-  .translation { color: var(--muted); font-size: 0.92em; }
-  .formerly { color: var(--muted); font-size: 0.88rem; font-style: italic; }
-  .coauthors { color: var(--muted); font-size: 0.95rem; }
-  ul.compact .sub { display: block; color: var(--muted); font-size: 0.92rem; line-height: 1.45; }
-
-  ul.compact { list-style: none; padding: 0; margin: 12px 0 0; }
-  ul.compact li { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 8px; }
-  ul.compact .when { color: var(--muted); white-space: nowrap; }
-
-  footer { margin-top: 56px; color: var(--muted); font-size: 0.82rem; line-height: 1.5; }
-
-  @media (max-width: 560px) {
-    header { gap: 16px; }
-    header img { width: 84px; height: 84px; }
-    h1 { font-size: 1.7rem; }
-    ul.compact li { flex-direction: column; gap: 0; }
-  }
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <main>
+
+<nav class="sitenav sans" aria-label="Main">
+  <a class="brand" href="./">Gonzalo Bueno Bustíos</a>
+  <ul>
+    <li><a href="./" aria-current="page">Home</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="tools.html">Tools &amp; Data</a></li>
+    <li><a href="cv.pdf" data-goatcounter-click="click-cv" data-goatcounter-title="CV PDF">CV</a></li>
+  </ul>
+</nav>
 
 <header>
   <div>
@@ -119,11 +58,6 @@
     <p class="role"><a href="mailto:gonzalo.bueno.b@gmail.com">gonzalo.bueno.b@gmail.com</a> · Lima, Perú</p>
     <div class="links sans">
       <a href="cv.pdf" data-goatcounter-click="click-cv" data-goatcounter-title="CV PDF">CV</a>
-      <a href="#research">Research</a>
-      <a href="#tools">Tools and Data</a>
-      <a href="#presentations">Presentations</a>
-      <a href="#experience">Experience</a>
-      <a href="#teaching">Teaching</a>
       <a href="https://ideas.repec.org/f/pbu655.html">RePEc</a>
       <a href="https://scholar.google.com/citations?user=BzmiGzIAAAAJ">Google Scholar</a>
       <a href="https://github.com/GonzaloBuenoB">GitHub</a>
@@ -137,146 +71,10 @@
   <p>I combine quantitative structural models with empirical methods and granular high-frequency data. I am currently a Macroeconomic Modeling Specialist at the Central Reserve Bank of Peru, contributing to monetary policy projections, structural modeling and policy research. I hold an MSc in Economics (Distinction) from the London School of Economics.</p>
 </section>
 
-<!-- ============ RESEARCH ============ -->
-<h2 id="research">Research</h2>
+<h2 id="research">Research Interests</h2>
+<p>International macroeconomics · Monetary economics · Foreign exchange intervention · Financial frictions · Exchange rates · Terms of trade · Inflation · Price setting.</p>
+<p id="tools" class="sans links"><a href="research.html">Research papers</a> <a id="presentations" href="research.html#presentations">Presentations</a> <a href="tools.html">Tools and data projects</a></p>
 
-<h3>Exchange rate dynamics and policy</h3>
-
-<div class="paper">
-  <div class="ptitle">What Does FX Intervention Buy? A Quantitative Evaluation of Peru's Managed Float</div>
-  <div class="status"><span class="tag">Working paper</span>2026 · Draft available on request</div>
-  <p class="blurb">I evaluate the BCRP's foreign exchange intervention in the Itskhoki–Mukhin (2026) model, in which intermediaries charge a state-dependent premium for holding currency risk, solved globally and calibrated to Peru over 2002–2025. I quantify how much of Peru's exchange-rate volatility is financially driven and how much of the welfare gain from optimal intervention a simple rule delivers, both on average and during the 2020–2021 stress episode, and compare the rule with the BCRP's observed intervention.</p>
-</div>
-
-<div class="paper">
-  <div class="ptitle">Discusión de teoría de política de intervención cambiaria y hechos estilizados para Perú</div>
-  <div class="translation">[FX intervention policy: theory and stylized facts for Peru]</div>
-  <div class="status"><span class="tag">Policy article</span><em>Revista Moneda</em>, submitted</div>
-  <p class="blurb">A review of how the segmented-markets literature resolved the puzzle that sterilized intervention should be irrelevant, organized around four policy questions (when intervention works, which shocks it should answer, what it should stabilize, and the role of reserves), with Peruvian data to read the BCRP's practice.</p>
-  <details>
-    <summary>Resumen (ES)</summary>
-    <p>La intervención cambiaria es práctica habitual entre los bancos centrales de economías emergentes, pero el modelo canónico predice que una intervención esterilizada no debería tener efecto alguno sobre el tipo de cambio. Este artículo revisa la literatura que resolvió esa tensión incorporando mercados financieros segmentados, y ordena las reglas de política que de allí se derivan en torno a cuatro preguntas: cuándo es efectiva la intervención, frente a qué choques conviene usarla, qué debe estabilizar y cuál es el rol de las reservas. Con datos del Perú, ofrece claves para interpretar la práctica del BCRP a la luz de estos marcos.</p>
-  </details>
-</div>
-
-<div class="paper">
-  <div class="ptitle">¿Términos de intercambio o nivel de precios en dólares? Qué mueve el tipo de cambio del Perú</div>
-  <div class="translation">[Terms of Trade or the Dollar Price Level? What Moves the Exchange Rate of Peru]</div>
-  <div class="formerly">Previously known as "Traspaso de los términos de intercambio hacia el tipo de cambio y su evolución en Perú"</div>
-  <div class="status"><span class="tag">Working paper</span> 2026</div>
-  <div class="coauthors">with Flavio Abanto, Guillermo Ferreyros and Youel Rojas</div>
-  <p class="blurb">We ask how much the sol appreciates when Peru's terms of trade improve. Using local projections with external instruments over 2002–2025, we show that the terms-of-trade index bundles two different things: the ratio of export to import prices, and their common level. The exchange-rate response comes from the common level, not from the ratio. Most of this appreciation reflects a weaker US dollar against other commodity-exporting currencies, rather than a move of the sol against its trading partners, although a sol-specific effect remains once we control for the dollar. The answer therefore depends on why the terms of trade improve: higher export prices appreciate the sol, while lower import prices show no clear effect.</p>
-</div>
-
-<h3>Financial frictions in small open economies</h3>
-
-<div class="paper">
-  <div class="ptitle">Compressing the Dollar-Credit Discount</div>
-  <div class="status"><span class="tag">Working paper</span>2026 · with Marco Ortiz</div>
-</div>
-
-<div class="paper">
-  <div class="ptitle">Portfolio Shocks and the Financial Accelerator in a Small Open Economy</div>
-  <div class="status"><span class="tag">Working paper</span>2026 · with Marco Ortiz</div>
-</div>
-
-<h3>Price setting and inflation</h3>
-
-<div class="paper">
-  <div class="ptitle"><a href="papers/Frequency_Magnitude_Peru_2025.pdf" data-goatcounter-click="click-paper-frequency-magnitude" data-goatcounter-title="Frequency vs Magnitude paper (PDF)">Do Firms Adjust Prices through Frequency or Magnitude? Granular High-Frequency Evidence from Peru's Inflationary Episode (2020–2024)</a></div>
-  <div class="status"><span class="tag">Working paper</span>2025</div>
-  <p class="blurb">Using supermarket microdata through Peru's 2020–2024 inflation, I show that firms responded by changing prices more often, not by changing them more: the hazard of adjustment rose while the average size of price changes stayed flat. The evidence points to state-dependent rather than time-dependent pricing.</p>
-  <details>
-    <summary>Abstract</summary>
-    <p>This paper analyzes firm-level price adjustment behavior during Peru's inflationary episode from 2020 to 2024, using high-frequency data from supermarket products. Guided by a simple Rotemberg (1982) model, I distinguish between two margins of adjustment: the frequency and the magnitude of price changes. After filtering out discounts and short-lived price spells, I document a clear upward shift in the distribution of year-on-year price changes, particularly for food items, confirming widespread price adjustment. The price change distribution is skewed toward positive values and bimodal, with few small changes, indicating that firms are more likely to implement sizable price increases than marginal adjustments, in line with the presence of adjustment costs. Hazard rate estimates show that half of prices change within two months, and that the likelihood of price adjustments rose during the inflationary period. Finally, I find that rising inflation was associated with an increase in the frequency of price changes, while the average magnitude remained stable. These results suggest that firms primarily respond to inflation by adjusting prices more often, rather than by raising them more sharply.</p>
-  </details>
-</div>
-
-<div class="paper">
-  <div class="ptitle">From Daily Prices to Inflation Trends: Constructing a Daily Consumer Price Index for Peru</div>
-  <div class="status"><span class="tag">Working paper</span>2025 · Draft available on request</div>
-  <p class="blurb">Daily price indexes built from web-scraped data follow official inflation trends but reveal what monthly aggregates hide: raw price dispersion is twice the official estimate, and commodity shocks reach their peak effect on processed-food prices 200 to 300 days later.</p>
-  <details>
-    <summary>Abstract</summary>
-    <p>We investigate price dynamics using web-scraped data from supermarkets. We constructed daily price indexes and compared them with official monthly inflation data and studied their reaction to commodity price shocks. To remove noise caused by short-lived price changes, a discount filter was applied to the price series. We compared four characteristics of the official statistics. First, the online price indexes show higher magnitudes of year-on-year variations than official estimates, but follow similar trends. Second, the trends of both price indexes seem to align in the long term, but indexes built out of individual prices seem to deviate for longer periods. Third, the ratio of food to non-food goods prices estimated with online data aligns with official inflation trends but diverges in magnitude for certain periods. Finally, the dispersion of raw prices is twice the estimate in official sources. Nonetheless, we show that aggregation captures relative price adjustments and ignores inner dynamics of price-setting, like coordination. Furthermore, we estimated impulse-response functions to commodity price shocks using a local projection specification. We found that the effect on processed foods tends to peak between 200 and 300 days after a shock. These findings highlight the potential of high-frequency data as an early indicator of inflation trends.</p>
-  </details>
-</div>
-
-<div class="paper">
-  <div class="ptitle"><a href="https://www.bis.org/2026-07/ifcb66_42.pdf" data-goatcounter-click="click-paper-inflation-price-dynamics" data-goatcounter-title="Inflation and Price Dynamics paper (PDF)">Inflation and Price Dynamics Analysis using High-Frequency Data from Supermarkets: Evidence from Peru</a></div>
-  <div class="status"><span class="tag">Published</span><em>IFC Bulletin</em> 66, Bank for International Settlements, 2026 · Presented at the 12th Biennial IFC Conference, Basel</div>
-  <p class="blurb">Builds the BCRP's first daily item-level price database, scraped from supermarket websites and classified into COICOP categories. Online price changes peaked later than official inflation but fell faster, and price durations shortened as inflation rose.</p>
-  <details>
-    <summary>Abstract</summary>
-    <p>I analyzed daily supermarket price data from Peru spanning the period of inflation increase from 2020 to 2022, followed by its subsequent reduction from 2023 and early 2024. The Central Reserve Bank of Peru lacked high-frequency price indices to monitor inflation and understand price formation. To address this gap, daily data from web pages of supermarkets was extracted and classified according to the COICOP classification. The findings reveal that price changes peaked later than official data but declined more rapidly. Price changes increased as inflation grew. This resulted in a negative correlation between inflation and duration of prices, which could be regarded as a shift in the inflation regime. Changes seem to be balanced between positive and negative values or biased towards the positive ones, so that variations related to trend prices are larger for increases than decreases.</p>
-  </details>
-  <span class="plinks"><a href="https://www.bis.org/2026-07/ifcb66_42.pdf" data-goatcounter-click="click-paper-inflation-price-dynamics" data-goatcounter-title="Inflation and Price Dynamics paper (PDF)">PDF</a></span>
-</div>
-
-<div class="paper">
-  <div class="ptitle"><a href="https://investigacion.bcrp.gob.pe/es/investigaciones/revista-moneda/revista-moneda-196/moneda-196-07" data-goatcounter-click="click-paper-processed-food-prices" data-goatcounter-title="Processed food price patterns article">Patrones de precios de alimentos procesados</a></div>
-  <div class="translation">[Price patterns of processed foods]</div>
-  <div class="status"><span class="tag">Published</span>with L. Olivera · <em>Revista Moneda</em> 196, pp. 45–55, BCRP, 2023</div>
-<p class="blurb">
-  Using daily supermarket price data from Peru, we identify five patterns of processed-food pricing based on discount-driven volatility and the frequency of regular-price adjustments. The analysis reveals differences across products and package sizes, highlighting how temporary discounts can obscure underlying price trends and how high-frequency data can improve inflation monitoring. </p>
-  <details>
-<summary>Resumen (ES)</summary>
-    <p>Este artículo realiza una primera exploración a la base de datos de precios de supermercados y clasifica el comportamiento de los alimentos procesados a partir de criterios sobre su volatilidad y frecuencia de actualización.</p>
-</details>
-</div>
-
-<div class="paper">
-  <div class="ptitle">Analyzing Peruvian Inflation Through the Lens of a Menu Cost Model</div>
-  <div class="status"><span class="tag">In progress</span>with Luis-Gonzalo Llosa</div>
-</div>
-
-<h3>Other</h3>
-
-<div class="paper">
-  <div class="ptitle">Economic Growth and the Natural Interest Rate</div>
-  <div class="status"><span class="tag">Policy article</span>with Luis Zapata and Youel Rojas · <em>Revista Moneda</em>, in preparation</div>
-</div>
-
-<!-- ============ TOOLS ============ -->
-<h2 id="tools">Tools and Data</h2>
-
-<div class="paper">
-  <div class="ptitle"><a href="papers/BCRP_Corpus2026.pdf" data-goatcounter-click="click-paper-bcrp-corpus" data-goatcounter-title="BCRP Corpus working paper (PDF) 21 Nov 2026">BCRP Corpus</a></div>
-  <div class="status"><span class="tag">In development</span>Sole developer · Banco Central de Reserva del Perú</div>
-  <p class="blurb">An LLM-based system, built on the Model Context Protocol, that lets researchers query the bank's published research and public reports (<em>Documentos de Trabajo</em>, <em>Revista Moneda</em> and <em>Reportes de Inflación</em>) in natural language. The corpus covers all three series. I am finished testing retrieval quality and automatic updates. Next steps are use trials and deployment inside the bank.</p>
-  <details>
-    <summary>Abstract of the working paper</summary>
-    <p>Central banks accumulate economic knowledge across working papers, policy reports and other publications. Accessing this evidence is difficult when documents span decades, languages and formats. I document BCRP Corpus, an independent prototype for searching public publications of the Banco Central de Reserva del Perú (BCRP) and retrieving passages linked to original PDF pages and report editions. The 11 November 2026 snapshot contains 1,441 indexed document records and 96,695 chunks, including 474 working papers, 788 articles from Revista Moneda, 89 Spanish-language Inflation Reports and 90 separately indexed report boxes. A further 465 boxes have searchable catalogue metadata and can be accessed through their parent reports. In a traced bilingual search on exchange-rate pass-through, I recover studies showing attenuation from import to consumer prices and use the original pages to distinguish a rolling long-run estimate from a fixed-horizon response to an externally instrumented shock. The exploratory evaluations document numerical transcription errors, ambiguous evidence and limits of historical reconstruction.</p>
-  </details>
-</div>
-
-<div class="paper">
-  <div class="ptitle">EconJarvis</div>
-  <div class="status"><span class="tag">Prototype</span>Research infrastructure for AI-assisted economics · Working prototype under active development</div>
-  <p class="blurb">A local-first research knowledge system for how economists interact with academic literature and conduct research with artificial intelligence. It combines reusable academic document corpora, keyword and semantic retrieval, and precise page-level citations, exposed through a Model Context Protocol (MCP) interface that connects research materials with AI assistants.</p>
-  <details>
-    <summary>More</summary>
-    <p>The system preserves original documents and their revision histories, while independent research workspaces keep project-specific evidence, hypotheses, and methodological decisions. The broader objective is an environment that supports the whole academic workflow, from literature exploration and theoretical modeling to empirical analysis, manuscript preparation, and evidence verification, with transparency, reproducibility, and researcher control.</p>
-  </details>
-</div>
-
-<div class="paper">
-  <div class="ptitle">Daily item-level price database for Peru</div>
-  <div class="status"><span class="tag">Data</span>Designer and builder · Banco Central de Reserva del Perú · Second place, BCRP Innovation Award (2022)</div>
-  <p class="blurb">The BCRP's first daily item-level price database: about 500,000 prices scraped from online supermarkets and classified into COICOP categories across 500+ products using machine-learning text classification. It is used for real-time inflation monitoring and policy analysis, and is the basis for the price-setting papers above.</p>
-</div>
-
-<!-- ============ PRESENTATIONS ============ -->
-<h2 id="presentations">Presentations</h2>
-<ul class="compact">
-  <li><span>BCRP Internal Research Seminar, Lima</span><span class="when">2025, 2026</span></li>
-  <li><span>Seminario de Economía, Banco Central de la República Dominicana</span><span class="when">2025</span></li>
-  <li><span>XLII Encuentro de Economistas del BCRP, Lima</span><span class="when">2024</span></li>
-  <li><span>12th Biennial IFC Conference, Bank for International Settlements, Basel</span><span class="when">2024</span></li>
-  <li><span>XLI Encuentro de Economistas del BCRP, Lima</span><span class="when">2023</span></li>
-</ul>
-
-<!-- ============ EXPERIENCE ============ -->
 <h2 id="experience">Experience</h2>
 <ul class="compact">
   <li><span>Macroeconomic Modeling Specialist, Banco Central de Reserva del Perú
@@ -285,8 +83,7 @@
     <span class="sub">Built the BCRP's first daily item-level CPI. Research on price setting reported to the Board.</span></span><span class="when">2021–2024</span></li>
 </ul>
 
-<!-- ============ EDUCATION & TEACHING ============ -->
-<h2>Education</h2>
+<h2 id="education">Education</h2>
 <ul class="compact">
   <li><span>MSc Economics, Distinction, London School of Economics and Political Science
     <span class="sub">Dissertation: “Is Peru's FX Intervention Optimal? A Welfare Analysis of the 2021 Depreciation”, supervised by Dmitry Mukhin. Funded by a BCRP study-leave scholarship.</span></span><span class="when">2026</span></li>
@@ -310,6 +107,9 @@ Study Center Gerzensee</span><span class="when">2027</span></li>
   <li><span>Second Place, BCRP Innovation Award</span><span class="when">2022</span></li>
   <li><span>Letter of Recognition for Merit, President of Universidad del Pacífico</span><span class="when">2017</span></li>
 </ul>
+
+<h2 id="cv">Curriculum Vitae</h2>
+<p><a href="cv.pdf" data-goatcounter-click="click-cv" data-goatcounter-title="CV PDF">Download CV (PDF)</a></p>
 
 <footer>
   The views expressed in my work are my own and do not necessarily reflect those of the Banco Central de Reserva del Perú.<br>
