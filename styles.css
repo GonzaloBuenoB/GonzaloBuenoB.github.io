@@ -516,3 +516,33 @@ details p {
 /* CV: breathing room between section rule and first entry */
 .content-group > .label + .compact { margin-top: 1.4rem; }
 .compact { gap: 1.25rem; }
+
+/* Linked paper titles: visible underline + automatic PDF / external marker */
+.ptitle a,
+.recent li > a[href$=".pdf"],
+.recent li > a[href^="http"] {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in oklab, currentColor 35%, transparent);
+  text-underline-offset: .2em;
+}
+.ptitle a:hover { text-decoration-color: var(--accent); }
+.ptitle a::after {
+  content: "↗";
+  display: inline-block;
+  margin-left: .4em;
+  font-family: var(--font-sans);
+  font-size: .7em;
+  color: var(--accent);
+  text-decoration: none;
+  vertical-align: .15em;
+}
+.ptitle a[href$=".pdf"]::after {
+  content: "PDF";
+  padding: .05rem .4rem;
+  border: 1px solid color-mix(in oklab, var(--accent) 40%, transparent);
+  border-radius: 3px;
+  font-size: .6em;
+  font-weight: 600;
+  letter-spacing: .06em;
+  vertical-align: .2em;
+}
