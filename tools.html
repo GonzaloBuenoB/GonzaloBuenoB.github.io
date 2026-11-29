@@ -15,55 +15,78 @@
 <meta property="og:description" content="Research infrastructure and data projects by Gonzalo Bueno Bustíos: BCRP Corpus, EconJarvis and a daily item-level price database for Peru.">
 <meta property="og:url" content="https://gonzalobuenob.github.io/tools.html">
 <meta property="og:image" content="https://gonzalobuenob.github.io/photo.jpeg">
+<script>
+  try {
+    const theme = localStorage.getItem('theme');
+    if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+  } catch {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<main>
-
-<nav class="sitenav sans" aria-label="Main">
-  <a class="brand" href="./">Gonzalo Bueno Bustíos</a>
-  <ul>
-    <li><a href="./">Home</a></li>
-    <li><a href="research.html">Research</a></li>
-    <li><a href="tools.html" aria-current="page">Tools &amp; Data</a></li>
-    <li><a href="cv.pdf" data-goatcounter-click="click-cv" data-goatcounter-title="CV PDF">CV</a></li>
-  </ul>
-</nav>
-
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="shell">
+  <div class="masthead">
+    <a class="brand" href="./">Gonzalo Bueno Bustíos</a>
+    <nav aria-label="Primary">
+      <ul>
+      <li><a href="./">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="tools.html" aria-current="page">Tools &amp; Data</a></li>
+      <li><a href="cv.html">CV</a></li>
+        <li>
+          <button class="theme-toggle" type="button" aria-label="Toggle dark mode" hidden>
+            <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z"/></svg>
+            <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="shell" id="main" tabindex="-1">
 <h1 class="page-title">Tools &amp; Data</h1>
 
-<div class="paper" id="bcrp-corpus">
-  <div class="ptitle"><a href="papers/BCRP_Corpus2026.pdf" data-goatcounter-click="click-paper-bcrp-corpus" data-goatcounter-title="BCRP Corpus working paper (PDF) 28 Nov 2026">BCRP Corpus</a></div>
-  <div class="status"><span class="tag">In development</span>Sole developer · Banco Central de Reserva del Perú</div>
+<div class="paper-list">
+<article class="paper" id="bcrp-corpus">
+  <h2 class="ptitle"><a href="papers/BCRP_Corpus2026.pdf" data-goatcounter-click="click-paper-bcrp-corpus" data-goatcounter-title="BCRP Corpus working paper (PDF) 28 Nov 2026">BCRP Corpus</a></h2>
+  <div class="status"><span class="tag">In development</span> Sole developer · Banco Central de Reserva del Perú</div>
   <p class="blurb">An LLM-based system, built on the Model Context Protocol, that lets researchers query the bank's published research and public reports (<em>Documentos de Trabajo</em>, <em>Revista Moneda</em> and <em>Reportes de Inflación</em>) in natural language. The corpus covers all three series. I am finished testing retrieval quality and automatic updates. Next steps are use trials and deployment inside the bank.</p>
   <details>
     <summary>Abstract of the working paper</summary>
     <p>Central banks accumulate economic knowledge in working papers, policy reports and other publications. Finding this evidence is difficult when the documents span decades, languages and formats. In this paper I document BCRP Corpus, an independent research prototype that makes the public publications of the Banco Central de Reserva del Perú (BCRP) accessible through lexical and semantic search. The AI assistant can combine both search methods, retrieve additional context and cite the original PDF pages and report editions. The 11 November 2026 snapshot contains 1,441 indexed document records and 96,695 searchable passages. These include 474 working papers, 788 articles from Revista Moneda, 89 Spanish-language Inflation Reports and 90 separately indexed report boxes. Another 465 boxes have searchable metadata and can be read through their parent reports. I illustrate how the corpus can help researchers find and compare evidence on exchange-rate pass-through and recover evidence on the effects of weather shocks on households. I also compare 40 AI-generated answers to five research questions under four tool configurations. In this exploratory pilot, nine of the ten answers that used the full corpus were judged factually correct by an AI evaluator, and five passed the evidence check. The results show why researchers need to check both the accuracy of an answer and the evidence that supports it. Further evaluation is needed to establish the relative performance of the corpus and its effect on research productivity.</p>
   </details>
-</div>
+</article>
 
-<div class="paper" id="econjarvis">
-  <div class="ptitle">EconJarvis</div>
-  <div class="status"><span class="tag">Prototype</span>Research infrastructure for AI-assisted economics · Working prototype under active development</div>
+<article class="paper" id="econjarvis">
+  <h2 class="ptitle">EconJarvis</h2>
+  <div class="status"><span class="tag">Prototype</span> Research infrastructure for AI-assisted economics · Working prototype under active development</div>
   <p class="blurb">A local-first research knowledge system for how economists interact with academic literature and conduct research with artificial intelligence. It combines reusable academic document corpora, keyword and semantic retrieval, and precise page-level citations, exposed through a Model Context Protocol (MCP) interface that connects research materials with AI assistants.</p>
   <details>
     <summary>More</summary>
     <p>The system preserves original documents and their revision histories, while independent research workspaces keep project-specific evidence, hypotheses, and methodological decisions. The broader objective is an environment that supports the whole academic workflow, from literature exploration and theoretical modeling to empirical analysis, manuscript preparation, and evidence verification, with transparency, reproducibility, and researcher control.</p>
   </details>
-</div>
+</article>
 
-<div class="paper" id="price-database">
-  <div class="ptitle">Daily item-level price database for Peru</div>
-  <div class="status"><span class="tag">Data</span>Designer and builder · Banco Central de Reserva del Perú · Second place, BCRP Innovation Award (2022)</div>
+<article class="paper" id="price-database">
+  <h2 class="ptitle">Daily item-level price database for Peru</h2>
+  <div class="status"><span class="tag">Data</span> Designer and builder · Banco Central de Reserva del Perú · Second place, BCRP Innovation Award (2022)</div>
   <p class="blurb">The BCRP's first daily item-level price database: about 500,000 prices scraped from online supermarkets and classified into COICOP categories across 500+ products using machine-learning text classification. It is used for real-time inflation monitoring and policy analysis, and is the basis for the <a href="research.html#price-setting">price-setting papers</a>.</p>
+</article>
 </div>
-
-<footer>
-  The views expressed in my work are my own and do not necessarily reflect those of the Banco Central de Reserva del Perú.<br>
-  Last updated November 2026.
-</footer>
-
 </main>
+<footer class="shell">
+  <div class="site-footer">
+    <p>© 2026 Gonzalo Bueno Bustíos · <a href="mailto:gonzalo.bueno.b@gmail.com">gonzalo.bueno.b@gmail.com</a></p>
+    <p>The views expressed in my work are my own and do not necessarily reflect those of the Banco Central de Reserva del Perú.<br>
+  Last updated November 2026.</p>
+  </div>
+</footer>
+<script src="site.js" defer></script>
 <script data-goatcounter="https://gonzalobuenob.goatcounter.com/count"
         async src="https://gc.zgo.at/count.js"></script>
 </body>

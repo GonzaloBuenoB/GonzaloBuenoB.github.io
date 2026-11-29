@@ -36,87 +36,96 @@
   }
 }
 </script>
+<script>
+  try {
+    const theme = localStorage.getItem('theme');
+    if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+  } catch {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<main>
-
-<nav class="sitenav sans" aria-label="Main">
-  <a class="brand" href="./">Gonzalo Bueno Bustíos</a>
-  <ul>
-    <li><a href="./" aria-current="page">Home</a></li>
-    <li><a href="research.html">Research</a></li>
-    <li><a href="tools.html">Tools &amp; Data</a></li>
-    <li><a href="cv.pdf" data-goatcounter-click="click-cv" data-goatcounter-title="CV PDF">CV</a></li>
-  </ul>
-</nav>
-
-<header>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="shell">
+  <div class="masthead">
+    <a class="brand" href="./">Gonzalo Bueno Bustíos</a>
+    <nav aria-label="Primary">
+      <ul>
+      <li><a href="./" aria-current="page">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="tools.html">Tools &amp; Data</a></li>
+      <li><a href="cv.html">CV</a></li>
+        <li>
+          <button class="theme-toggle" type="button" aria-label="Toggle dark mode" hidden>
+            <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z"/></svg>
+            <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="shell" id="main" tabindex="-1">
+<section class="intro">
   <div>
     <h1>Gonzalo Bueno Bustíos</h1>
-    <p class="role">Macroeconomic Modeling Specialist<br>Banco Central de Reserva del Perú (BCRP)</p>
-    <p class="role"><a href="mailto:gonzalo.bueno.b@gmail.com">gonzalo.bueno.b@gmail.com</a> · Lima, Perú</p>
-    <div class="links sans">
-      <a href="cv.pdf" data-goatcounter-click="click-cv" data-goatcounter-title="CV PDF">CV</a>
-      <a href="https://ideas.repec.org/f/pbu655.html">RePEc</a>
-      <a href="https://scholar.google.com/citations?user=BzmiGzIAAAAJ">Google Scholar</a>
-      <a href="https://github.com/GonzaloBuenoB">GitHub</a>
+    <p class="role"><span>Macroeconomic Modeling Specialist</span><br>Banco Central de Reserva del Perú (BCRP)</p>
+    <div class="bio">
+      <p>I am a macroeconomist working on international finance and monetary policy in small open economies. My research studies how financial frictions, external shocks and nominal rigidities shape exchange rates, inflation and the effectiveness of macroeconomic policy.</p>
+      <p>I combine quantitative structural models with empirical methods and granular high-frequency data. I am currently a Macroeconomic Modeling Specialist at the Central Reserve Bank of Peru, contributing to monetary policy projections, structural modeling and policy research. I hold an MSc in Economics (Distinction) from the London School of Economics.</p>
+    </div>
+    <div class="pill-row">
+      <a class="pill pill--primary" href="cv.pdf" data-goatcounter-click="click-cv" data-goatcounter-title="CV PDF">CV</a>
+      <a class="pill" href="https://ideas.repec.org/f/pbu655.html">RePEc</a>
+      <a class="pill" href="https://scholar.google.com/citations?user=BzmiGzIAAAAJ">Google Scholar</a>
+      <a class="pill" href="https://github.com/GonzaloBuenoB">GitHub</a>
     </div>
   </div>
-  <img src="photo.jpeg" alt="Gonzalo Bueno">
-</header>
-
-<section class="intro">
-  <p>I am a macroeconomist working on international finance and monetary policy in small open economies. My research studies how financial frictions, external shocks and nominal rigidities shape exchange rates, inflation and the effectiveness of macroeconomic policy.</p>
-  <p>I combine quantitative structural models with empirical methods and granular high-frequency data. I am currently a Macroeconomic Modeling Specialist at the Central Reserve Bank of Peru, contributing to monetary policy projections, structural modeling and policy research. I hold an MSc in Economics (Distinction) from the London School of Economics.</p>
+  <img class="portrait" src="photo.jpeg" width="1255" height="1626" alt="Portrait of Gonzalo Bueno Bustíos">
 </section>
-
-<h2 id="research">Research Interests</h2>
-<p>International macroeconomics · Monetary economics · Foreign exchange intervention · Financial frictions · Exchange rates · Terms of trade · Inflation · Price setting.</p>
-<p id="tools" class="sans links"><a href="research.html">Research papers</a> <a id="presentations" href="research.html#presentations">Presentations</a> <a href="tools.html">Tools and data projects</a></p>
-
-<h2 id="experience">Experience</h2>
-<ul class="compact">
-  <li><span>Macroeconomic Modeling Specialist, Banco Central de Reserva del Perú
-    <span class="sub">Projections and risk scenarios behind the monetary policy decision (Quarterly Projection Model, DSGE core); built the first Python prototype of the forecasting pipeline. Briefing notes on the natural interest rate for BIS meetings and the Governor, boxes in the <em>Reporte de Inflación</em>, monthly GDP nowcasting. Study leave for the LSE MSc, Aug 2025 – Jul 2026.</span></span><span class="when">2024–present</span></li>
-  <li><span>Price Statistics Specialist, Banco Central de Reserva del Perú
-    <span class="sub">Built the BCRP's first daily item-level CPI. Research on price setting reported to the Board.</span></span><span class="when">2021–2024</span></li>
-</ul>
-
-<h2 id="education">Education</h2>
-<ul class="compact">
-  <li><span>MSc Economics, Distinction, London School of Economics and Political Science
-    <span class="sub">Dissertation: “Is Peru's FX Intervention Optimal? A Welfare Analysis of the 2021 Depreciation”, supervised by Dmitry Mukhin. Funded by a BCRP study-leave scholarship.</span></span><span class="when">2026</span></li>
-  <li><span>Advanced Economics Extension Course (postgraduate level), BCRP</span><span class="when">2021</span></li>
-  <li><span>BS Economics, Universidad del Pacífico
-    </span><span class="when">2020</span></li>
-</ul>
-
-<h2 id="teaching">Teaching</h2>
-<ul class="compact">
-  <li><span>Teaching Assistant, Monetary Policy, BCRP Advanced Economics Extension Course</span><span class="when">2025</span></li>
-  <li><span>Teaching Assistant, Universidad del Pacífico: International Macroeconomics, Macroeconomics II, Econometrics I, Mathematics III–IV, Intro to Microeconomics</span><span class="when">2018–2023</span></li>
-</ul>
-
-<h2 id="honors">Honors and Awards</h2>
-<ul class="compact">
-  <li><span>Selected participant, Topics in Monetary Economics (PhD-level central bank course),
-Study Center Gerzensee</span><span class="when">2027</span></li>
-  <li><span>BCRP Study Leave Scholarship, MSc at LSE</span><span class="when">2025</span></li>
-  <li><span>Employee of the Year, Information and Economic Analysis Division, BCRP</span><span class="when">2022</span></li>
-  <li><span>Second Place, BCRP Innovation Award</span><span class="when">2022</span></li>
-  <li><span>Letter of Recognition for Merit, President of Universidad del Pacífico</span><span class="when">2017</span></li>
-</ul>
-
-<h2 id="cv">Curriculum Vitae</h2>
-<p><a href="cv.pdf" data-goatcounter-click="click-cv" data-goatcounter-title="CV PDF">Download CV (PDF)</a></p>
-
-<footer>
-  The views expressed in my work are my own and do not necessarily reflect those of the Banco Central de Reserva del Perú.<br>
-  Last updated November 2026.
-</footer>
-
+<hr>
+<div class="home-lower">
+  <div>
+    <section>
+      <h2 class="label">Contact</h2>
+      <dl class="contact">
+        <dt>Email</dt><dd><a href="mailto:gonzalo.bueno.b@gmail.com">gonzalo.bueno.b@gmail.com</a></dd>
+        <dt>Location</dt><dd>Lima, Perú</dd>
+      </dl>
+    </section>
+    <section class="interests">
+      <h2 class="label" id="research">Research Interests</h2>
+      <p>International macroeconomics · Monetary economics · Foreign exchange intervention · Financial frictions · Exchange rates · Terms of trade · Inflation · Price setting.</p>
+    </section>
+  </div>
+  <section>
+    <h2 class="label">Recent work</h2>
+    <ul class="recent">
+      <li><a href="research.html#corpus-paper">BCRP Corpus: An AI-Assisted Research and Information Retrieval System for Central Banking</a>
+        <div><span class="tag">Working paper</span> 2026</div></li>
+      <li><a href="research.html#fx-intervention">What Does FX Intervention Buy? A Quantitative Evaluation of Peru's Managed Float</a>
+        <div><span class="tag">Working paper</span> 2026 · Draft available on request</div></li>
+      <li><a href="research.html#terms-of-trade">¿Términos de intercambio o nivel de precios en dólares? Qué mueve el tipo de cambio del Perú</a>
+        <div><span class="tag">Working paper</span> 2026 · with Flavio Abanto, Guillermo Ferreyros and Youel Rojas</div></li>
+      <li><a href="research.html#inflation-price-dynamics">Inflation and Price Dynamics Analysis using High-Frequency Data from Supermarkets: Evidence from Peru</a>
+        <div><span class="tag">Published</span> <em>IFC Bulletin</em> 66, Bank for International Settlements, 2026 · Presented at the 12th Biennial IFC Conference, Basel</div></li>
+    </ul>
+    <a class="all-research" href="research.html">All research →</a>
+  </section>
+</div>
 </main>
+<footer class="shell">
+  <div class="site-footer">
+    <p>© 2026 Gonzalo Bueno Bustíos · <a href="mailto:gonzalo.bueno.b@gmail.com">gonzalo.bueno.b@gmail.com</a></p>
+    <p>The views expressed in my work are my own and do not necessarily reflect those of the Banco Central de Reserva del Perú.<br>
+  Last updated November 2026.</p>
+  </div>
+</footer>
+<script src="site.js" defer></script>
 <script data-goatcounter="https://gonzalobuenob.goatcounter.com/count"
         async src="https://gc.zgo.at/count.js"></script>
 </body>
