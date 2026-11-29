@@ -1,1 +1,18 @@
 .DS_Store
+
+# secrets / local credentials (security hardening 2026-11-24)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+id_rsa*
+id_ed25519*
+auth.json
+.credentials.json
+.netrc
+.git-credentials
+nohup.out
